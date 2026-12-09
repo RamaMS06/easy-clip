@@ -1,0 +1,78 @@
+{
+  "source_credit": "Original video: \"Disappear And Come Back Unrecognizable In 3 Months\" by TJR",
+  "replace": {"tea": "T"},
+  "clips": [
+    {
+      "id": "knew-him-as-guy-who-drank",
+      "title": "They Knew Him as the Guy Who Drank 😳",
+      "description": "In college he was just the guy who drank and smoked... so he packed up and left 😳\n\nWould you move to become someone new? 👇",
+      "hashtags": ["#shorts", "#TJR", "#selfimprovement", "#mindset", "#motivation"],
+      "hook": "THEY KNEW HIM AS\nTHE GUY WHO DRANK",
+      "ranges": [[310.8, 315.6], [279.5, 315.6]],
+      "layout": "fill",
+      "crop_x": 0.5,
+      "keywords": ["drank", "smoke", "recreate", "reinvent", "successful", "moved"],
+      "fit": [[279.74, 286.62], [295.0, 300.76]],
+      "thumbnail": {
+        "style": "native",
+        "panels": [{"time": 284.5}, {"time": 290.0}],
+        "caption": "Everyone in college knew him as the party guy 🍻"
+      }
+    },
+    {
+      "id": "lazy-in-the-gym-lazy-at-work",
+      "title": "Lazy in the Gym? Lazy at Work Too 😬",
+      "description": "Skipping the gym and eating whatever you want? He says it shows up in your work too 😬\n\nWhere are you least disciplined right now? 👇",
+      "hashtags": ["#shorts", "#TJR", "#discipline", "#mindset", "#gym"],
+      "hook": "LAZY IN THE GYM?\nLAZY AT WORK TOO",
+      "ranges": [[372.8, 394.6]],
+      "layout": "fill",
+      "crop_x": 0.52,
+      "keywords": ["undisciplined", "disciplined", "gym", "diet", "work", "every"],
+      "thumbnail": {
+        "style": "native",
+        "time": 376.0,
+        "crop_x": 0.52,
+        "caption": "He said this in a viking hat 💀"
+      }
+    },
+    {
+      "id": "3-months-to-be-unrecognizable",
+      "title": "3 Months to Be Unrecognizable 😳",
+      "description": "Watching this and doing nothing won't change anything. Write your goals down today ✍️\n\nWhat's your goal for the next 3 months? 👇",
+      "hashtags": ["#shorts", "#TJR", "#goals", "#motivation", "#discipline"],
+      "hook": "3 MONTHS TO BE\nUNRECOGNIZABLE",
+      "ranges": [[578.5, 584.2], [555.6, 578.45]],
+      "layout": "fill",
+      "crop_x": 0.52,
+      "keywords": ["goals", "promise", "every", "three", "months", "unrecognizable", "action"],
+      "fit": [[553.14, 556.39]],
+      "thumbnail": {
+        "style": "native",
+        "time": 566.0,
+        "crop_x": 0.52,
+        "big": "3 MONTHS",
+        "big_color": [40, 210, 90],
+        "caption": "Write this down before you sleep ✍️",
+        "text_y": 1020
+      }
+    },
+    {
+      "id": "how-to-be-the-luckiest-person",
+      "title": "How to Be the Luckiest Person 🍀",
+      "description": "Someone else is going to take the opportunity you're waiting on... unless you move first 🍀\n\nWhat's one action you're taking today? 👇",
+      "hashtags": ["#shorts", "#TJR", "#motivation", "#mindset", "#success"],
+      "hook": "HOW TO BE THE\nLUCKIEST PERSON",
+      "ranges": [[584.4, 611.2]],
+      "layout": "fill",
+      "crop_x": 0.52,
+      "keywords": ["action", "today", "opportunities", "luckiest", "God", "earth"],
+      "fit": [[594.59, 602.06], [604.85, 607.11]],
+      "thumbnail": {
+        "style": "native",
+        "panels": [{"time": 603.0}, {"time": 588.0, "crop_x": 0.52}],
+        "caption": "This is how he makes his own luck 🍀"
+      }
+    }
+  ]
+}

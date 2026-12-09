@@ -1,0 +1,293 @@
+{
+  "source_credit": "Original video: \"How A Billionaire Spends His Week In St Barths\" by TJR",
+  "mask": [
+    "shitting"
+  ],
+  "clips": [
+    {
+      "id": "up-80k-then-only-20k",
+      "title": "Up $80,000 Then Only $20,000",
+      "description": "Up $80K... then only $20K. Most traders panic and close right here 😬\n\nWould you have closed it? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#trading",
+        "#daytrading",
+        "#tradingpsychology"
+      ],
+      "hook": "UP $80,000 THEN\nONLY $20,000",
+      "ranges": [
+        [
+          1525.2,
+          1536.05
+        ],
+        [
+          1541.3,
+          1574.6
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.5,
+      "keywords": [
+        "$80,000",
+        "$20,000",
+        "monetary",
+        "invalidated",
+        "close"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "panels": [
+          {
+            "time": 1510.0,
+            "focus": [
+              0.47,
+              0.4
+            ],
+            "zoom": 1.3
+          },
+          {
+            "time": 1538.0,
+            "focus": [
+              0.55,
+              0.28
+            ],
+            "zoom": 1.35
+          }
+        ],
+        "big": "+$20,000",
+        "big_color": [
+          40,
+          210,
+          90
+        ],
+        "caption": "He was up $80K a minute ago 😬"
+      }
+    },
+    {
+      "id": "one-entry-then-done",
+      "title": "1 Entry a Day, Then You're Done",
+      "description": "Set your bias, find one entry... then stop staring at the 1-minute chart 🧘\n\nHow many trades do you take a day? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#trading",
+        "#daytrading",
+        "#tradingpsychology"
+      ],
+      "hook": "1 ENTRY A DAY\nTHEN YOU'RE DONE",
+      "ranges": [
+        [
+          1637.0,
+          1667.5
+        ],
+        [
+          1681.4,
+          1698.6
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.56,
+      "keywords": [
+        "bias",
+        "entry",
+        "done",
+        "waiting",
+        "rules"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 1666.0,
+        "crop_x": 0.55,
+        "caption": "1 entry a day. Then you're DONE ✋"
+      }
+    },
+    {
+      "id": "lost-1-5r-closing-early",
+      "title": "You Lost 1.5R by Closing Early",
+      "description": "The trade hit every take profit... but you closed early because of one candle 😬\n\nDo you have an exit strategy? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#trading",
+        "#riskmanagement",
+        "#tradingpsychology"
+      ],
+      "hook": "YOU LOST 1.5R\nBY CLOSING EARLY",
+      "ranges": [
+        [
+          1699.6,
+          1706.2
+        ],
+        [
+          1725.8,
+          1732.1
+        ],
+        [
+          1733.8,
+          1767.7
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.56,
+      "keywords": [
+        "exit",
+        "strategies",
+        "1.5",
+        "psychological",
+        "scared"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "panels": [
+          {
+            "time": 1470.0,
+            "focus": [
+              0.45,
+              0.42
+            ],
+            "zoom": 1.3
+          },
+          {
+            "time": 1722.0,
+            "focus": [
+              0.5,
+              0.3
+            ],
+            "zoom": 1.35
+          }
+        ],
+        "big": "-1.5R",
+        "big_color": [
+          255,
+          45,
+          45
+        ],
+        "caption": "Closing early cost you this 😭"
+      }
+    },
+    {
+      "id": "dont-know-dont-touch",
+      "title": "Don't Know What's Next? Don't Touch",
+      "description": "Price ripping against you and you have no idea what's next... this is exactly when to do nothing 🙌\n\nDo you move your stop loss? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#trading",
+        "#daytrading",
+        "#tradingpsychology"
+      ],
+      "hook": "DON'T KNOW WHAT'S\nNEXT? DON'T TOUCH",
+      "ranges": [
+        [
+          1831.65,
+          1870.5
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.56,
+      "keywords": [
+        "stop",
+        "loss",
+        "actions",
+        "money",
+        "know"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "panels": [
+          {
+            "time": 1825.0,
+            "focus": [
+              0.33,
+              0.4
+            ],
+            "zoom": 1.3
+          },
+          {
+            "time": 1856.0,
+            "focus": [
+              0.5,
+              0.3
+            ],
+            "zoom": 1.2
+          }
+        ],
+        "caption": "Price ripping against you? Do NOTHING 🙌"
+      }
+    },
+    {
+      "id": "win-100k-or-lose-70k",
+      "title": "Win $100K or Lose $70K?",
+      "description": "No profits taken yet. Either $100K... or a $70K loss. Watch how it ended 😳\n\nCould you sit through this? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#trading",
+        "#daytrading",
+        "#tradingpsychology"
+      ],
+      "hook": "WIN $100K OR\nLOSE $70K?",
+      "ranges": [
+        [
+          1363.85,
+          1385.3
+        ],
+        [
+          1896.2,
+          1905.3
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.55,
+      "keywords": [
+        "$70,000",
+        "$50,000",
+        "$100,000",
+        "$53,000",
+        "art"
+      ],
+      "fit": [
+        [
+          1897.7,
+          1907.0
+        ]
+      ],
+      "cutaways": [
+        {
+          "at": 1372.0,
+          "src": 1341.0,
+          "dur": 2.4
+        }
+      ],
+      "thumbnail": {
+        "style": "native",
+        "panels": [
+          {
+            "time": 1335.0,
+            "focus": [
+              0.55,
+              0.4
+            ],
+            "zoom": 1.3
+          },
+          {
+            "time": 1370.0,
+            "focus": [
+              0.55,
+              0.3
+            ],
+            "zoom": 1.35
+          }
+        ],
+        "big": "-$70,000?",
+        "big_color": [
+          255,
+          45,
+          45
+        ],
+        "caption": "Or +$100K. No profits taken yet 😳"
+      }
+    }
+  ]
+}

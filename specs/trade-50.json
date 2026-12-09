@@ -1,0 +1,328 @@
+{
+  "source_credit": "Original video: \"How To Trade Using Only $50\" by TJR",
+  "replace": {
+    "pro-firms": "prop firms",
+    "pro-firm": "prop firm"
+  },
+  "layout": "fill",
+  "crop_x": 0.53,
+  "clips": [
+    {
+      "id": "3-mistakes-kill-every-trader",
+      "title": "3 Mistakes That Kill Every Trader 💀",
+      "description": "You already know what you're doing wrong... so why do you keep doing it? 😤\n\nWhich one is yours? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#tradingpsychology",
+        "#daytrading",
+        "#trading"
+      ],
+      "hook": "3 MISTAKES THAT\nKILL EVERY TRADER",
+      "ranges": [
+        [
+          285.75,
+          294.95
+        ],
+        [
+          305.75,
+          338.1
+        ]
+      ],
+      "keywords": [
+        "same",
+        "mistakes",
+        "over-traded",
+        "over-leveraged",
+        "risk",
+        "three",
+        "killer"
+      ],
+      "fit": [
+        [
+          329.23,
+          332.92
+        ]
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 290.5,
+        "crop_x": 0.53,
+        "big": "3 MISTAKES",
+        "big_color": [
+          255,
+          45,
+          45
+        ],
+        "caption": "You already know what they are 😤",
+        "text_y": 1380
+      },
+      "cutaways": [
+        {
+          "at": 307.6,
+          "video": "footage/st-barths-1080.mp4",
+          "src": 1322,
+          "dur": 2.0,
+          "crop_x": 0.45,
+          "fit": false
+        },
+        {
+          "at": 313.8,
+          "video": "footage/prop-firms/source.mp4",
+          "src": 2083,
+          "dur": 2.0,
+          "crop_x": 0.62,
+          "fit": false
+        }
+      ]
+    },
+    {
+      "id": "minus-50-to-minus-200",
+      "title": "From -$50 to -$200 in 3 Trades 😳",
+      "description": "It starts with one $50 loss and \"I'll just make it back\"... 😬\n\nEver been in this spiral? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#tradingpsychology",
+        "#revengetrading",
+        "#daytrading"
+      ],
+      "hook": "FROM -$50 TO -$200\nIN 3 TRADES",
+      "ranges": [
+        [
+          495.5,
+          538.1
+        ]
+      ],
+      "keywords": [
+        "50",
+        "100",
+        "200",
+        "lose",
+        "strategy",
+        "broke"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 532.0,
+        "crop_x": 0.53,
+        "big": "-$200",
+        "big_color": [
+          255,
+          45,
+          45
+        ],
+        "caption": "It started with just $50 😬",
+        "text_y": 1180
+      },
+      "cutaways": [
+        {
+          "at": 501.9,
+          "video": "footage/st-barths-1080.mp4",
+          "src": 1332,
+          "dur": 2.0,
+          "crop_x": 0.47,
+          "fit": false
+        },
+        {
+          "at": 515.8,
+          "video": "footage/prop-firms/source.mp4",
+          "src": 2221,
+          "dur": 2.0,
+          "crop_x": 0.62,
+          "fit": false
+        },
+        {
+          "at": 532.5,
+          "video": "footage/confluences/source.mp4",
+          "src": 421,
+          "dur": 2.0,
+          "crop_x": 0.6,
+          "fit": false
+        }
+      ]
+    },
+    {
+      "id": "the-loop-that-blows-accounts",
+      "title": "The Loop That Blows Accounts 💀",
+      "description": "Lose a trade, try to make it back, lose again... he was stuck in this loop too 😶\n\nWhat finally made you stop? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#tradingpsychology",
+        "#revengetrading",
+        "#trading"
+      ],
+      "hook": "THE LOOP THAT\nBLOWS ACCOUNTS",
+      "ranges": [
+        [
+          557.7,
+          575.3
+        ],
+        [
+          540.9,
+          549.95
+        ]
+      ],
+      "keywords": [
+        "loop",
+        "lose",
+        "back",
+        "blown",
+        "everything",
+        "familiar",
+        "stopping"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 569.5,
+        "crop_x": 0.53,
+        "big": "ACCOUNT BLOWN",
+        "big_color": [
+          255,
+          45,
+          45
+        ],
+        "caption": "Does this sound familiar? 😶",
+        "text_y": 1180
+      },
+      "cutaways": [
+        {
+          "at": 562.3,
+          "video": "footage/confluences/source.mp4",
+          "src": 431,
+          "dur": 2.0,
+          "crop_x": 0.6,
+          "fit": false
+        },
+        {
+          "at": 569.4,
+          "video": "footage/st-barths-1080.mp4",
+          "src": 1112,
+          "dur": 2.0,
+          "crop_x": 0.45,
+          "fit": false
+        }
+      ]
+    },
+    {
+      "id": "doubled-then-lost-it-all",
+      "title": "Doubled the Account... Then Lost It All 😳",
+      "description": "One good trade doubles the account. The same risk on the next one wipes it out 😬\n\nHow much do you risk per trade? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#tradingpsychology",
+        "#riskmanagement",
+        "#trading"
+      ],
+      "hook": "DOUBLED THE ACCOUNT\nTHEN LOST IT ALL",
+      "ranges": [
+        [
+          439.35,
+          462.0
+        ]
+      ],
+      "keywords": [
+        "doubled",
+        "half",
+        "whole",
+        "account",
+        "everything",
+        "risking"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 448.0,
+        "crop_x": 0.53,
+        "big": "2X → $0",
+        "big_color": [
+          255,
+          45,
+          45
+        ],
+        "caption": "Doubled it... then the next trade 😬",
+        "text_y": 1180
+      },
+      "cutaways": [
+        {
+          "at": 444.4,
+          "video": "footage/confluences/source.mp4",
+          "src": 421,
+          "dur": 2.0,
+          "crop_x": 0.6,
+          "fit": false
+        },
+        {
+          "at": 452.5,
+          "video": "footage/st-barths-1080.mp4",
+          "src": 1053,
+          "dur": 2.0,
+          "crop_x": 0.5,
+          "fit": false
+        }
+      ]
+    },
+    {
+      "id": "50-into-a-million-overnight",
+      "title": "$50 Into a Million Overnight? 😂",
+      "description": "He tried it. Lost multiple rounds of $50 doing it 💀\n\nEver chased a home-run trade? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#tradingpsychology",
+        "#daytrading",
+        "#trading"
+      ],
+      "hook": "$50 INTO A MILLION\nOVERNIGHT?",
+      "ranges": [
+        [
+          86.1,
+          105.1
+        ],
+        [
+          351.45,
+          360.2
+        ]
+      ],
+      "keywords": [
+        "$50",
+        "million",
+        "overnight",
+        "lifetime",
+        "home-run"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 97.0,
+        "crop_x": 0.53,
+        "big": "$50 → $1M?",
+        "big_color": [
+          40,
+          210,
+          90
+        ],
+        "caption": "He tried this. More than once 💀",
+        "text_y": 1180
+      },
+      "cutaways": [
+        {
+          "at": 93.2,
+          "video": "footage/st-barths-1080.mp4",
+          "src": 1342,
+          "dur": 2.0,
+          "crop_x": 0.47,
+          "fit": false
+        },
+        {
+          "at": 356.0,
+          "video": "footage/prop-firms/source.mp4",
+          "src": 2221,
+          "dur": 2.0,
+          "crop_x": 0.62,
+          "fit": false
+        }
+      ]
+    }
+  ]
+}

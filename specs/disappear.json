@@ -1,0 +1,229 @@
+{
+  "source_credit": "Original video: \"Disappear And Come Back Unrecognizable In 3 Months\" by TJR",
+  "clips": [
+    {
+      "id": "paid-100k-to-skip-mistakes",
+      "title": "He Paid $100,000 to Skip Mistakes",
+      "description": "Already successful... and he still paid over $100,000 for mentors this year alone 😳\n\nWhat's the best money you ever spent on learning? 👇",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#mindset",
+        "#entrepreneur",
+        "#selfimprovement"
+      ],
+      "hook": "HE PAID $100,000\nTO SKIP MISTAKES",
+      "ranges": [
+        [
+          457.0,
+          510.5
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.5,
+      "keywords": [
+        "$100,000",
+        "mistakes",
+        "significantly",
+        "billionaire",
+        "learning",
+        "grow"
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 465.0,
+        "crop_x": 0.36,
+        "big": "$100,000",
+        "big_color": [
+          40,
+          210,
+          90
+        ],
+        "caption": "TJR paid this just to skip his mistakes 😳"
+      }
+    },
+    {
+      "id": "parents-said-stop-day-trading",
+      "title": "His Parents Said Stop Day Trading",
+      "description": "Parents, teachers, everyone told him day trading would never work... so he committed anyway 🔥\n\nWho doubted you the most? 👇\n\nNot financial advice.",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#daytrading",
+        "#mindset",
+        "#motivation"
+      ],
+      "hook": "HIS PARENTS SAID\nSTOP DAY TRADING",
+      "ranges": [
+        [
+          139.6,
+          169.6
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.5,
+      "keywords": [
+        "never",
+        "day",
+        "trading",
+        "commit",
+        "life",
+        "work"
+      ],
+      "fit": [
+        [
+          144.45,
+          154.0
+        ],
+        [
+          155.8,
+          163.95
+        ]
+      ],
+      "thumbnail": {
+        "style": "native",
+        "panels": [
+          {
+            "time": 153.0
+          },
+          {
+            "time": 161.0,
+            "crop_x": 0.6
+          }
+        ],
+        "caption": "His parents told him to quit day trading 😶"
+      }
+    },
+    {
+      "id": "240-pounds-to-a-marathon",
+      "title": "From 240 Pounds to a Marathon",
+      "description": "He was 240 pounds and nearly obese... then he made one promise to himself 💪\n\nWhat's the change you keep putting off? 👇",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#discipline",
+        "#fitness",
+        "#mindset"
+      ],
+      "hook": "FROM 240 POUNDS\nTO A MARATHON",
+      "ranges": [
+        [
+          338.2,
+          394.8
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.5,
+      "keywords": [
+        "240",
+        "pounds",
+        "marathon",
+        "six",
+        "pack",
+        "undisciplined",
+        "disciplined"
+      ],
+      "fit": [
+        [
+          340.85,
+          351.15
+        ]
+      ],
+      "cutaways": [
+        {
+          "at": 368.5,
+          "src": 179.7,
+          "dur": 2.0
+        },
+        {
+          "at": 388.8,
+          "src": 599.3,
+          "dur": 2.0
+        }
+      ],
+      "thumbnail": {
+        "style": "native",
+        "panels": [
+          {
+            "time": 341.5,
+            "crop_x": 0.72
+          },
+          {
+            "time": 174.6,
+            "focus": [
+              0.55,
+              0.4
+            ],
+            "zoom": 1.6
+          }
+        ],
+        "big": "240 LBS",
+        "big_color": [
+          255,
+          45,
+          45
+        ],
+        "caption": "Then he ran a marathon 😳"
+      }
+    },
+    {
+      "id": "hit-10k-dont-sit-back",
+      "title": "Hit $10K a Month? Don't Sit Back",
+      "description": "First $5K or $10K month... most people relax right here. He says that's the mistake 😬\n\nAre you proud or satisfied right now? 👇",
+      "hashtags": [
+        "#shorts",
+        "#TJR",
+        "#entrepreneur",
+        "#mindset",
+        "#motivation"
+      ],
+      "hook": "HIT $10K A MONTH?\nDON'T SIT BACK",
+      "ranges": [
+        [
+          510.8,
+          548.2
+        ]
+      ],
+      "layout": "fill",
+      "crop_x": 0.5,
+      "keywords": [
+        "$5,000",
+        "$10,000",
+        "proud",
+        "satisfied",
+        "goal",
+        "level"
+      ],
+      "fit": [
+        [
+          524.35,
+          528.25
+        ]
+      ],
+      "cutaways": [
+        {
+          "at": 513.8,
+          "src": 599.3,
+          "dur": 2.2
+        },
+        {
+          "at": 543.6,
+          "src": 592.2,
+          "dur": 2.0
+        }
+      ],
+      "thumbnail": {
+        "style": "native",
+        "time": 521.5,
+        "crop_x": 0.36,
+        "big": "$10K/MONTH?",
+        "big_color": [
+          40,
+          210,
+          90
+        ],
+        "caption": "Don't you dare sit back 😤"
+      }
+    }
+  ]
+}

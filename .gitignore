@@ -1,0 +1,12 @@
+# big media: never in git
+footage/
+output/
+*.mp4
+*.m4a
+*.webm
+*.part
+
+# local / generated
+.claude/settings.local.json
+__pycache__/
+*.pyc
